@@ -13,5 +13,5 @@
 
 <p align="center">
   <a href="mailto:goyalvishal7711@gmail.com">goyalvishal7711@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/vishal-goyal-906837303/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/codevishal17">LinkedIn</a>
 </p>
