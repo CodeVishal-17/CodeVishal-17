@@ -1,79 +1,17 @@
-<div align="center">
+<p align="center">
+  <a href="https://github.com/search?q=is%3Apr+author%3ACodeVishal-17+is%3Apublic+is%3Amerged+-user%3ACodeVishal-17+merged%3A2026-01-01..2026-12-30&amp;type=pullrequests">
+    <img src="./assets/orbit.svg" width="100%" alt="Vishal Goyal · Machine learning and open source. A pixel astronaut codes above a mountain lake as 37 gold lights orbit a planet." title="37 public pull requests merged into other people’s projects from 1 January to 30 December 2026. Explore them on GitHub.">
+  </a>
+  <br>
+  <sub>Each gold light marks <a href="https://github.com/search?q=is%3Apr+author%3ACodeVishal-17+is%3Apublic+is%3Amerged+-user%3ACodeVishal-17+merged%3A2026-01-01..2026-12-30&amp;type=pullrequests">one of my merged pull requests from 2026</a>.</sub>
+</p>
 
-<img src="./assets/header.svg" width="860" alt="Vishal — AI / ML engineer. Machine learning, LLM agents and RAG systems, AI infrastructure, open source."/>
+<p align="center">
+  I’m <strong>Vishal Goyal</strong>, a CS student at ITM University specialising in AI and machine learning.<br>
+  I built a <a href="https://github.com/openclimatefix/graph_weather/pull/216">weather model for Open Climate Fix</a> and made <a href="https://github.com/kubeflow/kale/pull/970">Kubeflow Pipelines easier to run locally</a>.
+</p>
 
-<a href="https://portfolio-beta-eight-faznv8dgr8.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
-<a href="https://github.com/CodeVishal-17"><b>GitHub</b></a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/vishal-goyal-906837303/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-<a href="mailto:goyalvishal7711@gmail.com"><b>Email</b></a>
-
-<img src="https://komarev.com/ghpvc/?username=CodeVishal-17&color=58a6ff&style=flat-square&label=profile+views" alt="Profile views"/>
-
-</div>
-
-<br/>
-
-I build AI systems and the engineering underneath them — machine learning, LLM agents, and the infrastructure that keeps both honest.
-
-Early in my career, and I'd rather say that plainly than pad it. No job titles yet — just a habit of building the thing instead of reading about it.
-
-## Currently
-
-| Building | Learning | Exploring |
-| :-- | :-- | :-- |
-| AI-powered applications | Machine learning | LLMs · Agents |
-| Developer tools | Data structures & algorithms | Computer vision |
-| Research-style experiments | AI systems design | AI infrastructure |
-
-## GitHub
-
-<div align="center">
-
-<img height="170" src="https://awesome-github-stats.azurewebsites.net/user-stats/CodeVishal-17?theme=github-dark&cardType=octocat&preferLogin=false&Background=0D1117&Border=21262D" alt="GitHub stats for CodeVishal-17: total commits, pull requests, issues and repositories contributed to."/>
-<img height="170" src="https://streak-stats.demolab.com/?user=CodeVishal-17&background=0D1117&border=21262D&stroke=21262D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&currStreakLabel=58A6FF&sideNums=E6EDF3&sideLabels=7D8590&dates=545D68" alt="Contribution streak: total contributions, current streak and longest streak."/>
-
-<img width="860" src="https://github-readme-activity-graph.vercel.app/graph?username=CodeVishal-17&bg_color=0d1117&color=e6edf3&title_color=58a6ff&line=58a6ff&point=58a6ff&area=true&area_color=58a6ff&border_color=21262d&custom_title=Contributions%20-%20last%2031%20days&radius=8" alt="Contribution activity over the last 31 days."/>
-
-</div>
-
-## Open source
-
-Where the work happens — the projects themselves, not a PR tally.
-
-| Ecosystem | Domain |
-| :-- | :-- |
-| [Kubeflow](https://github.com/kubeflow) | ML workloads on Kubernetes |
-| [PyTorch Lightning](https://github.com/Lightning-AI/pytorch-lightning) | Training loops that scale without the boilerplate |
-| [DeepMind Concordia](https://github.com/google-deepmind/concordia) | Generative agent simulation |
-| [Langflow](https://github.com/langflow-ai/langflow) · OpenRAG | Visual pipelines for LLM and RAG systems |
-| [Open Climate Fix](https://github.com/openclimatefix) | Solar forecasting to cut grid emissions |
-| [Microsoft AzureTRE](https://github.com/microsoft/AzureTRE) | Trusted research environments on Azure |
-| [Django](https://github.com/django/django) | The Python web framework for perfectionists |
-| [Google etils](https://github.com/google/etils) | Shared Python tooling used across Google |
-
-
-
-## Stack
-
-Bold is what I reach for first.
-
-| | |
-| :-- | :-- |
-| **AI / ML** | **Python** · **PyTorch** · **scikit-learn** · **Hugging Face** · **LLMs** · **Embeddings** · NumPy · Pandas |
-| **Backend** | **FastAPI** · **Node.js** · **REST APIs** · Django |
-| **Data** | **PostgreSQL** · **pgvector** · MySQL |
-| **Frontend** | **React** · **Next.js** · **TypeScript** · **Tailwind** · Angular |
-| **Tooling** | **Git** · **Docker** · Jupyter · Vercel · Render |
-
-**Baselines first** — cosine similarity before a fine-tune, Postgres before a vector store. Then build it, break it, and go again.
-
-## Say hi
-
-Open to collaboration, open-source work, and conversations about ML systems.
-
-<a href="https://portfolio-beta-eight-faznv8dgr8.vercel.app/">portfolio</a> &nbsp;·&nbsp;
-<a href="mailto:goyalvishal7711@gmail.com">goyalvishal7711@gmail.com</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/vishal-goyal-906837303/">LinkedIn</a> &nbsp;·&nbsp;
-<a href="https://github.com/CodeVishal-17">GitHub</a>
-
-<sub>Counters above come straight from the GitHub API. Everything else here is something I built or somewhere I contributed.</sub>
+<p align="center">
+  <a href="mailto:goyalvishal7711@gmail.com">goyalvishal7711@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/vishal-goyal-906837303/">LinkedIn</a>
+</p>
