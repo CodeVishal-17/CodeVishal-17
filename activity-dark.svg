@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="208" viewBox="0 0 1000 208" role="img" aria-labelledby="title desc">
+<title id="title">374 contributions · Current streak 2 days · Longest streak 6 days</title>
+<desc id="desc">All-time figures as of 2026-12-31. Each bar shows contributions in one of the last 52 weeks. The final bar covers the most recent seven days.</desc>
+<style>
+text{text-anchor:middle}
+.label,.date{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+.label{font-size:20px;letter-spacing:1.25px}
+.date{font-size:16px}
+.value{font:56px Georgia,"Times New Roman",serif}
+.unit{font-size:37px;font-style:italic}
+@keyframes blink{0%,100%{opacity:.45}50%{opacity:1}}
+.now{animation:blink 3.5s ease-in-out infinite}
+@media(max-width:520px){.label{font-size:25px;letter-spacing:0}.date{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.now{animation:none}}
+</style>
+<path d="M333 12v73M667 12v73" stroke="#91cddd" stroke-opacity=".32" stroke-width="1.4"/>
+<text class="label" x="161" y="27" fill="#a9b9c5">CONTRIBUTIONS</text>
+<text class="value" x="161" y="85" fill="#f1eee4">374</text>
+<text class="label" x="500" y="27" fill="#a9b9c5">CURRENT STREAK</text>
+<text class="value" x="500" y="85" fill="#ff865c">2<tspan class="unit" dx="10">days</tspan></text>
+<text class="label" x="839" y="27" fill="#a9b9c5">LONGEST STREAK</text>
+<text class="value" x="839" y="85" fill="#f1eee4">6<tspan class="unit" dx="10">days</tspan></text>
+<g><title>2026-01-02 – 2026-01-08 · 17</title>
+<path d="M12.0 168v-13.38" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-01-09 – 2026-01-15 · 16</title>
+<path d="M31.1 168v-12.59" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-01-16 – 2026-01-22 · 19</title>
+<path d="M50.3 168v-14.95" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-01-23 – 2026-01-29 · 8</title>
+<path d="M69.4 168v-6.30" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-01-30 – 2026-02-05 · 3</title>
+<path d="M88.5 168v-2.36" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-02-06 – 2026-02-12 · 2</title>
+<path d="M107.7 168v-1.57" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-02-13 – 2026-02-19 · 4</title>
+<path d="M126.8 168v-3.15" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-02-20 – 2026-02-26 · 5</title>
+<path d="M146.0 168v-3.93" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-02-27 – 2026-03-05 · 1</title>
+<path d="M165.1 168v-0.79" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-03-06 – 2026-03-12 · 0</title>
+<circle cx="184.2" cy="168" r="2.35" fill="#a9b9c5" opacity=".5"/>
+</g>
+<g><title>2026-03-13 – 2026-03-19 · 1</title>
+<path d="M203.4 168v-0.79" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-03-20 – 2026-03-26 · 1</title>
+<path d="M222.5 168v-0.79" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-03-27 – 2026-04-02 · 1</title>
+<path d="M241.6 168v-0.79" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-04-03 – 2026-04-09 · 0</title>
+<circle cx="260.8" cy="168" r="2.35" fill="#a9b9c5" opacity=".5"/>
+</g>
+<g><title>2026-04-10 – 2026-04-16 · 5</title>
+<path d="M279.9 168v-3.93" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-04-17 – 2026-04-23 · 0</title>
+<circle cx="299.1" cy="168" r="2.35" fill="#a9b9c5" opacity=".5"/>
+</g>
+<g><title>2026-04-24 – 2026-04-30 · 0</title>
+<circle cx="318.2" cy="168" r="2.35" fill="#a9b9c5" opacity=".5"/>
+</g>
+<g><title>2026-05-01 – 2026-05-07 · 1</title>
+<path d="M337.3 168v-0.79" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-05-08 – 2026-05-14 · 3</title>
+<path d="M356.5 168v-2.36" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-05-15 – 2026-05-21 · 11</title>
+<path d="M375.6 168v-8.66" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-05-22 – 2026-05-28 · 39</title>
+<path d="M394.7 168v-30.69" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-05-29 – 2026-06-04 · 12</title>
+<path d="M413.9 168v-9.44" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-06-05 – 2026-06-11 · 0</title>
+<circle cx="433.0" cy="168" r="2.35" fill="#a9b9c5" opacity=".5"/>
+</g>
+<g><title>2026-06-12 – 2026-06-18 · 0</title>
+<circle cx="452.2" cy="168" r="2.35" fill="#a9b9c5" opacity=".5"/>
+</g>
+<g><title>2026-06-19 – 2026-06-25 · 7</title>
+<path d="M471.3 168v-5.51" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-06-26 – 2026-07-02 · 3</title>
+<path d="M490.4 168v-2.36" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-07-03 – 2026-07-09 · 5</title>
+<path d="M509.6 168v-3.93" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-07-10 – 2026-07-16 · 61</title>
+<path d="M528.7 168v-48.00" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-07-17 – 2026-07-23 · 8</title>
+<path d="M547.8 168v-6.30" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-07-24 – 2026-07-30 · 1</title>
+<path d="M567.0 168v-0.79" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-07-31 – 2026-08-06 · 1</title>
+<path d="M586.1 168v-0.79" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-08-07 – 2026-08-13 · 2</title>
+<path d="M605.3 168v-1.57" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-08-14 – 2026-08-20 · 3</title>
+<path d="M624.4 168v-2.36" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-08-21 – 2026-08-27 · 5</title>
+<path d="M643.5 168v-3.93" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-08-28 – 2026-09-03 · 2</title>
+<path d="M662.7 168v-1.57" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-09-04 – 2026-09-10 · 1</title>
+<path d="M681.8 168v-0.79" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-09-11 – 2026-09-17 · 0</title>
+<circle cx="700.9" cy="168" r="2.35" fill="#a9b9c5" opacity=".5"/>
+</g>
+<g><title>2026-09-18 – 2026-09-24 · 3</title>
+<path d="M720.1 168v-2.36" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-09-25 – 2026-10-01 · 8</title>
+<path d="M739.2 168v-6.30" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-10-02 – 2026-10-08 · 4</title>
+<path d="M758.4 168v-3.15" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-10-09 – 2026-10-15 · 18</title>
+<path d="M777.5 168v-14.16" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-10-16 – 2026-10-22 · 5</title>
+<path d="M796.6 168v-3.93" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-10-23 – 2026-10-29 · 2</title>
+<path d="M815.8 168v-1.57" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-10-30 – 2026-11-05 · 4</title>
+<path d="M834.9 168v-3.15" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-11-06 – 2026-11-12 · 1</title>
+<path d="M854.0 168v-0.79" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-11-13 – 2026-11-19 · 10</title>
+<path d="M873.2 168v-7.87" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-11-20 – 2026-11-26 · 59</title>
+<path d="M892.3 168v-46.43" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-11-27 – 2026-12-03 · 3</title>
+<path d="M911.5 168v-2.36" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g><title>2026-12-04 – 2026-12-10 · 0</title>
+<circle cx="930.6" cy="168" r="2.35" fill="#a9b9c5" opacity=".5"/>
+</g>
+<g><title>2026-12-11 – 2026-12-17 · 0</title>
+<circle cx="949.7" cy="168" r="2.35" fill="#a9b9c5" opacity=".5"/>
+</g>
+<g><title>2026-12-18 – 2026-12-24 · 1</title>
+<path d="M968.9 168v-0.79" stroke="#91cddd" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<g class="now"><title>2026-12-25 – 2026-12-31 · 7</title>
+<path d="M988.0 168v-5.51" stroke="#ff865c" stroke-width="7.8" stroke-linecap="round"/>
+</g>
+<text class="date" x="7" y="200" fill="#a9b9c5" style="text-anchor:start">02 Jan 2026</text>
+<text class="date" x="500" y="200" fill="#a9b9c5" style="text-anchor:middle">Weekly contributions</text>
+<text class="date" x="993" y="200" fill="#a9b9c5" style="text-anchor:end">31 Dec 2026</text>
+</svg>
