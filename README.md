@@ -5,26 +5,12 @@
   </picture>
 </a>
 
-I’m a computer science student at ITM University in Gwalior, India. I mostly write Python.
+I’m a CS student at **ITM University, Gwalior**, specialising in AI and machine learning.<br>
+Outside class, I work on weather models and solar power forecasting.
 
-My [first contribution to Open Climate Fix](https://github.com/openclimatefix/solar-consumer/pull/136) was a fix for a Docker image that thought every release was `0.0.0`. Four months later, I added [GenDA](https://github.com/openclimatefix/graph_weather/pull/216), a diffusion model that uses readings from weather sensors.
+**Tech stack** &nbsp; `Python` `PyTorch` `NumPy` `FastAPI` `Docker`
 
-### What I’m working on
-
-Can a weather model read data on two grids and make a forecast on a third? My [prototype for `graph_weather`](https://github.com/openclimatefix/graph_weather/pull/250) combines both inputs on a shared mesh. I’m [testing the third grid in my fork](https://github.com/CodeVishal-17/graph_weather/pull/1).
-
-<a href="https://github.com/CodeVishal-17/graph_weather/blob/a33332950da93a0616efd4ee92f3ffd08c717c7d/tests/test_multigrid_fgn.py#L108-L157">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/mesh-dark.svg">
-    <img src="./assets/mesh-light.svg" width="100%" alt="A test with 12 × 7 and 18 × 7 input grids, a shared icosahedral mesh and a 9 × 5 output grid." title="Open the test that checks the output shape and gradient flow.">
-  </picture>
-</a>
-
-### Other work
-
-- I added `make kfp-dev` to [Kubeflow Kale](https://github.com/kubeflow/kale/pull/970) to run a notebook as a local pipeline. Getting it to work [a second time](https://github.com/kubeflow/kale/pull/970#discussion_r4222343494) meant stopping the old server before rebuilding the directory it was serving.
-- My [PyTorch Lightning patch](https://github.com/Lightning-AI/pytorch-lightning/pull/21470) lets you pass `weights_only` directly to `Fabric.load()` and `Fabric.load_raw()`.
-- For my [software defect prediction study](https://github.com/CodeVishal-17/research-), I compared 23 release pairs across 11 Java projects. I wanted to know whether a model spots bugs more reliably in classes that keep the same name between releases.
+**Open source** &nbsp; [Open Climate Fix](https://github.com/openclimatefix/graph_weather) &nbsp;·&nbsp; [Kubeflow Kale](https://github.com/kubeflow/kale) &nbsp;·&nbsp; [PyTorch Lightning](https://github.com/Lightning-AI/pytorch-lightning)
 
 ---
 
