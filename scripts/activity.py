@@ -4,7 +4,9 @@ import json
 import subprocess
 import sys
 from datetime import date, datetime, timedelta, timezone
+from html.parser import HTMLParser
 from pathlib import Path
+from urllib.request import Request, urlopen
 
 DAY = timedelta(days=1)
 LOGIN = "CodeVishal-17"
@@ -18,6 +20,53 @@ query($login: String!, $start: DateTime!, $end: DateTime!) {
   }
 }
 """
+
+
+class DayLabels(HTMLParser):
+    """Join calendar cells to the public labels that visitors see on hover."""
+
+    def __init__(self):
+        super().__init__()
+        self.cells = {}
+        self.labels = {}
+        self.key = None
+
+    def handle_starttag(self, tag, attrs):
+        attr = dict(attrs)
+        if tag == "td" and "data-date" in attr:
+            self.cells[attr["id"]] = date.fromisoformat(attr["data-date"])
+        if tag == "tool-tip":
+            self.key = attr.get("for")
+
+    def handle_data(self, data):
+        if self.key:
+            self.labels[self.key] = self.labels.get(self.key, "") + data
+
+    def handle_endtag(self, tag):
+        if tag == "tool-tip":
+            self.key = None
+
+    def values(self, start, end):
+        result = {}
+        for key, d in self.cells.items():
+            if start <= d <= end:
+                first = self.labels[key].strip().split()[0].replace(",", "")
+                result[d] = 0 if first == "No" else int(first)
+        if len(result) != (end - start).days + 1:
+            raise ValueError("Incomplete public contribution calendar")
+        return result
+
+
+def published_days(start, end):
+    # No credentials. This includes only the totals visible on the public profile.
+    url = (f"https://github.com/users/{LOGIN}/contributions"
+           f"?tab=overview&from={end:%Y-%m}-01&to={end}")
+    request = Request(url, headers={"Accept-Language": "en", "User-Agent": "CodeVishal-17-profile"})
+    parser = DayLabels()
+    with urlopen(request, timeout=15) as page:
+        parser.feed(page.read().decode("utf-8"))
+    parser.close()
+    return parser.values(start, end)
 
 
 def calendar(today):
@@ -36,15 +85,25 @@ def calendar(today):
             raise ValueError(result["errors"])
         user = result["data"]["user"]
         joined = date.fromisoformat(user["createdAt"][:10])
-        for week in user["contributionsCollection"]["contributionCalendar"]["weeks"]:
-            for entry in week["contributionDays"]:
-                d = date.fromisoformat(entry["date"])
-                if start <= d <= end:
-                    counts[d] = int(entry["contributionCount"])
-        # Don't replace a good graphic if the calendar response is incomplete.
-        if any(start + DAY * i not in counts for i in range((end - start).days + 1)
-               if start + DAY * i >= joined):
-            raise ValueError(f"Incomplete calendar for {year}")
+        # The API can omit anonymised contributions shown on the public profile.
+        # Prefer complete public calendar years. Fall back to GraphQL if the
+        # HTML changes or the public calendar is temporarily unavailable.
+        try:
+            visible = published_days(start, end)
+        except (OSError, ValueError, KeyError, IndexError) as exc:
+            print(f"{year}: using API counts ({type(exc).__name__})")
+            visible = {}
+            for week in user["contributionsCollection"]["contributionCalendar"]["weeks"]:
+                for entry in week["contributionDays"]:
+                    d = date.fromisoformat(entry["date"])
+                    if start <= d <= end:
+                        visible[d] = int(entry["contributionCount"])
+            first = max(joined, start)
+            if len(visible) < (end - first).days + 1:
+                raise ValueError(f"Incomplete calendar for {year}")
+        else:
+            print(f"{year}: public profile calendar")
+        counts.update(visible)
         if year <= joined.year:
             return counts
         year -= 1

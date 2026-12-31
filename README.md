@@ -5,12 +5,31 @@
   </picture>
 </a>
 
-I’m a CS student at **ITM University, Gwalior**, specialising in AI and machine learning.<br>
-Outside class, I work on weather models and solar power forecasting.
+### About me
 
-**Tech stack** &nbsp; `Python` `PyTorch` `NumPy` `FastAPI` `Docker`
+I’m a computer science student at **ITM University** in Gwalior, India. I specialise in AI and machine learning, and I write most of my code in Python.
 
-**Open source** &nbsp; [Open Climate Fix](https://github.com/openclimatefix/graph_weather) &nbsp;·&nbsp; [Kubeflow Kale](https://github.com/kubeflow/kale) &nbsp;·&nbsp; [PyTorch Lightning](https://github.com/Lightning-AI/pytorch-lightning)
+Right now I’m working through [CS50 AI](https://cs50.harvard.edu/ai/) and reading Andriy Burkov’s [*The Hundred-Page Machine Learning Book*](https://themlbook.com/).
+
+### Open source
+
+I work on weather forecasting with [Open Climate Fix](https://github.com/openclimatefix/graph_weather) and have also contributed to [Kubeflow Kale](https://github.com/kubeflow/kale) and [PyTorch Lightning](https://github.com/Lightning-AI/pytorch-lightning).
+
+<a href="https://github.com/openclimatefix/graph_weather">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/forecast-dark.svg">
+    <img src="./assets/forecast-light.svg" width="100%" alt="Weather data flows through a shared mesh to produce a forecast." title="Explore graph_weather at Open Climate Fix">
+  </picture>
+</a>
+
+### GitHub activity
+
+<a href="https://github.com/CodeVishal-17#js-contribution-activity-description">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeVishal-17/CodeVishal-17/profile-activity/activity-dark.svg">
+    <img src="https://raw.githubusercontent.com/CodeVishal-17/CodeVishal-17/profile-activity/activity-light.svg" width="100%" alt="My all-time contributions, current streak, longest streak and weekly activity over the past 52 weeks." title="See my contribution calendar on GitHub">
+  </picture>
+</a>
 
 ---
 
