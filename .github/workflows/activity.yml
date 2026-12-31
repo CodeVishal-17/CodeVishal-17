@@ -1,0 +1,48 @@
+name: Profile activity
+
+on:
+  schedule:
+    - cron: '23 0,6,12,18 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/activity.yml'
+      - 'scripts/activity.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'CodeVishal-17/CodeVishal-17' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Draw both themes from the public contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/activity.py "$RUNNER_TEMP"
+      - name: Publish only changed graphics to the activity branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=refs/heads/profile-activity
+          if [[ -n "$(git ls-remote --heads origin "$branch")" ]]; then
+            git fetch --no-tags --depth=1 origin "$branch"
+            git switch --detach FETCH_HEAD
+          else
+            git switch --orphan profile-activity
+          fi
+          cp "$RUNNER_TEMP"/activity-{light,dark}.svg .
+          git add -- activity-light.svg activity-dark.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh the public contribution chart"
+          git push origin "HEAD:$branch"
